@@ -36,7 +36,7 @@ const Projects = () => {
     },
     {
       title: "Job-Hunt",
-      link: "https://github.com/Karan420057/Job_Hunter.git",     // Paster here the deployed link of the project
+      link: "https://job-hunter-1-sbrl.onrender.com", 
       bgColor: "#7209b7",
       image: isMobile ? photo2 : img2,
     }
