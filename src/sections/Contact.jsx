@@ -2,7 +2,7 @@ import React, { useState } from 'react'
 import { motion } from 'framer-motion'
 import ParticlesBackground from '../components/ParticlesBackground'
 import emailjs from '@emailjs/browser';
-import Astra from "../assets/astra.png"
+import Astra from "../assets/Astra.png";
 
 const SERVICE_ID = import.meta.env.VITE_SERVICE_ID;
 const TEMPLATE_ID = import.meta.env.VITE_TEMPLATE_ID;
@@ -79,7 +79,7 @@ const Contact = () => {
         >
           <motion.img 
             src={Astra} 
-            slt="Astronaut" 
+            alt="Astronaut" 
             animate={{y: [0, -10, 0]}}
             transition={{duration: 2, repeat: Infinity, ease: "easeInOut"}}
             className='w-72 md:w-140 rounded-2xl shadow-lg object-cover' 
